@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-12",
+  "title": "每日 AI 游戏综合日报 - 2026-12-12",
+  "summary": "本次检索覆盖12月11日08:30至12月12日08:30（Asia/Shanghai），精选1条可核验的新更新；另从过去7天保留2项独立的项目管理实践，关注助手升级、任务恢复和长期例行任务维护。",
+  "items": [
+    {
+      "title": "Hermes Agent 1.0.1：统一工具连接管理，升级先分清安装方式",
+      "paragraphs": [
+        "NousResearch 的 Hermes Agent 1.0.1 将1.0.0之后的改动汇入稳定发布。官方列出的窗口内变更包括：Desktop、TUI和经典 CLI 统一查看、停用及移除普通 MCP 安装；Webapp 与远程主机可选择 Stable、Canary 或 Main 更新通道；插件安装增加能力授权审查。这些是项目方披露的功能，未提供实际团队的维护成效数据。",
+        "升级入口并不一致：CLI 使用 hermes update，Microsoft Store 应用通过商店更新，Docker／Hermes Cloud 使用 nousresearch/hermes-agent:stable 或 :latest；通过 .exe／.dmg 安装的桌面应用本次没有变化，要等下一次捆绑发布。完整分类说明还要等1.1.0，不能据此认定各端已同时拿到全部改动。",
+        "可以借鉴（建议）：为长期使用的助手登记安装方式、更新通道和工具连接；先在测试端试新插件并核对能力授权，再升级常用运行端，升级后检查实际可用功能。"
+      ],
+      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.1"
+    }
+  ],
+  "workflow": {
+    "title": "AI 项目管理实践",
+    "items": [
+      {
+        "heading": "Claude Code：从失败节点恢复，同时检查旧工作盘",
+        "body": "Claude Code 2.1.345 官方说明新增：在 /workflows 中按 p，可恢复失败或手动停止的工作流，已经完成的智能体不会重新运行。同一说明提醒，自托管 runner 在保留磁盘且使用 --push-outcome-on-release 的恢复会话中，旧文件副本可能在提交时覆盖同事工作，建议每次会话使用新磁盘。原始发布时间为12月11日06:04（Asia/Shanghai），早于本次24小时窗口，仅收入周内实践；未披露生产环境恢复成功率。\n\n可以借鉴（建议）：恢复前核对已完成节点的产物、当前分支和失败位置，再继续剩余步骤；自托管团队另按官方说明安排工作盘，交接记录保留提交和验证证据。",
+        "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.345"
+      },
+      {
+        "heading": "Grok Bot：保存例行任务前检查连接器与设备依赖",
+        "body": "SpaceX Super Intelligence 官方文档确认，Grok Bot 是使用持久云电脑的助手。12月11日的1.11.1更新说明（包含1.11.0）称，保存 routine 前会检查所需连接器并提示补齐；需要 Mac 或手机应用的运行会暂停并解释原因。电脑无响应时，服务器保存的例行任务仍可加载；团队审计日志还会记录防护规则或 hook 阻止、暂停智能体动作的情况。这是官方功能说明，未给出长期任务成功率；日志只有日期，未把它当作精确24小时内新闻。\n\n可以借鉴（建议）：给每个长期例行任务补齐连接器清单、设备依赖、失败通知对象和最后一次成功结果；交接时实跑一次，并核对产物或投递回执，任务仍出现在列表中不能代替执行验收。",
+        "url": "https://grok.com/product/bot/changelog#v1.11.1"
+      }
+    ]
+  }
+}
