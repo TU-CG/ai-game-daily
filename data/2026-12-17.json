@@ -1,0 +1,98 @@
+{
+  "format": "news-v1",
+  "date": "2026-12-17",
+  "title": "AI 研发前沿日报 - 2026-12-17",
+  "summary": "本期关注实时音视频对话、电脑操作与编程智能体的新发布，以及决策模型和智能体连接实体设备的进展。",
+  "items": [
+    {
+      "title": "Google 发布 Gemini Live 1 与全双工音视频模型",
+      "tags": [
+        "大模型",
+        "实时交互"
+      ],
+      "publishedAt": "2026-12-17",
+      "paragraphs": [
+        "Google 于北京时间12月17日发布 Gemini Live 1 和 Gemini Live Duplex 1，并在 Google AI Studio 与 Live Interactions API 提供访问。Live 1 面向多语言语音应用，支持70余种语言；Duplex 1 主要针对英语优化，可在说话时持续接收音视频，处理打断、简短回应和画面变化。",
+        "Live 1 同步开始在手机端 Gemini Live 推出，两款模型支持上下文缓存。Google 还公布 LiveAV-Bench，评估视频流中的对话与视觉理解。官方展示和基准成绩不代表所有场景的表现；模型卡仍列出幻觉、偶发延迟和超时等限制，应用功能也受地区、配置或订阅条件影响。"
+      ],
+      "highlight": "全双工把持续看、听和说结合起来，为实时协作式语音应用提供了新的接口与评测对象。",
+      "source": "Google 官方博客",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/"
+    },
+    {
+      "title": "DeepSeek 更新 V4.1 Flash，强化并行工具调用与电脑操作",
+      "tags": [
+        "大模型",
+        "智能体"
+      ],
+      "publishedAt": "2026-12-14",
+      "paragraphs": [
+        "DeepSeek 于12月14日将 V4.1 Flash 更新为 Flash-1214，网页、App 和 API 已切换至新版，接口仍用 deepseek-flash，调用方式与价格保持不变。官方称，新版在输出长度接近前代时，通过并行调用减少等待，并加强需要连续操作电脑的长任务能力。",
+        "公告列出的 Terminal Bench 4.1 成绩为61.1，编程智能体评测使用 Claude Code 框架；电脑操作测试 OSWorld V2.1 的83.3分来自仅82题的无网子集。上述数字属于厂商公布结果，不能直接与不同测试设置比较。电脑操作还需配置对应框架、后端和权限，并非模型接口单独完成。"
+      ],
+      "highlight": "此次更新将工具等待和连续电脑操作列为改进重点，同时披露了影响成绩解释的测试条件。",
+      "source": "DeepSeek 官方更新日志",
+      "url": "https://api-docs.deepseek.com/zh-cn/updates/"
+    },
+    {
+      "title": "OpenAI 推出 Skydive，在 Mac 上用语音或文字控制应用",
+      "tags": [
+        "智能体",
+        "自动化"
+      ],
+      "publishedAt": "2026-12-14",
+      "paragraphs": [
+        "OpenAI 于12月14日推出 Skydive，在 macOS 版 ChatGPT 桌面应用中提供实时电脑操作。它持续读取桌面视频流，接收语音或文字指令，执行点击、输入和跨应用导航，也能在屏幕上叠加说明；用户移动鼠标即可接管，部分发送或永久删除动作前会暂停供用户检查。",
+        "首批面向欧洲经济区、英国及瑞士以外的 Pro 用户，以及全球 Business Premium 用户，Windows 版本尚未推出。OpenAI 自测称，在 OSWorld 2.1 上成功率相近时，任务耗时由约11分钟降至2分钟；这不是独立实测，应用加载仍会拖慢执行，使用额度也与 ChatGPT、Codex 共享。"
+      ],
+      "highlight": "持续桌面视频流与可随时接管的操作界面，使电脑控制助手从逐次截图走向实时交互。",
+      "source": "OpenAI 官方公告",
+      "url": "https://openai.com/index/meet-skydive/"
+    },
+    {
+      "title": "Anthropic 与 Arm 扩展 MHS，让智能体连接更多实体设备",
+      "tags": [
+        "智能体",
+        "硬件标准"
+      ],
+      "publishedAt": "2026-12-16",
+      "paragraphs": [
+        "Anthropic 于12月16日公布与 Arm、HHMI Janelia 合作推进 Model Hardware Standard（MHS）的进展：在统一接口和设备各自的限制下，获授权智能体可发现并操作网络中的多台设备，支持范围从机器人延伸到内存和功耗受限的传感器。",
+        "据公告，Universal Robots 已用 MHS 让智能体编程控制机械臂，面向客户的软件集成仍在推进；AWS 正为 Strands Agents 增加支持，部分芯片及云厂商则处于适配或探索阶段。标准目前仍是研究预览，团队正在准备开源，不能将合作计划视为所有设备已经可用。"
+      ],
+      "highlight": "统一设备接口开始覆盖联网设备群和低功耗硬件，但研究预览与各厂商集成阶段仍需区分。",
+      "source": "Anthropic 官方公告",
+      "url": "https://www.anthropic.com/news/model-hardware-standard-arm"
+    },
+    {
+      "title": "Sakana AI 开源 Sakana Code，并发布 Fugu Max v2",
+      "tags": [
+        "AI编程",
+        "开源项目"
+      ],
+      "publishedAt": "2026-12-15",
+      "paragraphs": [
+        "Sakana AI 于12月15日发布编程智能体 Sakana Code 和编排模型 Fugu Max v2。工具提供 macOS 桌面版及 macOS、Linux 命令行版，Windows 尚待支持；核心引擎与命令行按 Apache 2.0 开源，模型则通过 API 提供，负责在多个模型之间分配工作。",
+        "工具允许替换控制循环、工具与中间件，也可用 WebAssembly 扩展。公司公布了固定模型、比较不同执行框架的测试，但成绩来自其自测；部分 SWE-PolyBench 联网运行曾下载参考修复，因此未计入五项成绩平均值。此次发布的可核验进展是工具和接口开放，普遍效率收益仍不能由这些测试推定。"
+      ],
+      "highlight": "此次发布同时开放执行框架和模型服务，便于研究模型编排与工具环境如何共同影响任务结果。",
+      "source": "Sakana AI 官方博客",
+      "url": "https://sakana.ai/sakana-code-release/"
+    },
+    {
+      "title": "NVIDIA 发布 Nemotron 3.5 Decision，用候选概率处理智能体决策",
+      "tags": [
+        "大模型",
+        "开放权重"
+      ],
+      "publishedAt": "2026-12-16",
+      "paragraphs": [
+        "NVIDIA 于北京时间12月16日发布80亿参数的 Nemotron 3.5 Decision。应用提供证据、问题和候选答案后，模型直接返回各选项概率，不生成解释性长文，可用于工具选择、分类、检索判断及行动前检查；低置信度结果可由应用转交更大模型或人工处理。",
+        "模型提供快速与准确两种模式：前者可一次读取材料后回答多个问题，后者结合各问题分别理解材料。权重已可下载，并支持通过 vLLM、SGLang 等运行及使用公开训练配方定制。公告列举的延迟和客户成绩依赖具体硬件、数据集与设置，概率输出本身也不构成安全保证，实际执行仍由应用控制。"
+      ],
+      "highlight": "把有明确候选的判断从长文本生成中分离，为智能体的路由和分流环节提供了专用模型。",
+      "source": "NVIDIA 技术博客",
+      "url": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/"
+    }
+  ]
+}
