@@ -1,0 +1,69 @@
+{
+  "format": "news-v1",
+  "date": "2026-12-18",
+  "title": "AI 研发前沿日报 - 2026-12-18",
+  "summary": "本期关注 Cline 并入 Replit 后的服务调整、生物医学本地检索模型，以及 Xcode 原生编程助手和图像编辑模型的新进展。",
+  "items": [
+    {
+      "title": "Replit 收购 Cline，开源代码保留，托管服务进入过渡期",
+      "tags": [
+        "AI编程",
+        "开源项目"
+      ],
+      "publishedAt": "2026-12-17",
+      "paragraphs": [
+        "Replit 于北京时间12月17日宣布收购开源编程智能体 Cline，Cline 全体团队立即加入。Replit 表示，将结合自身云平台与 Cline 的本地部署技术，让企业选择模型和运行环境；交易价格未在公告中披露。Cline 代码与文档继续公开，代码维持 Apache 2.0 许可。",
+        "服务层面，Cline 官网已关闭新账户注册，现有额度与 ClinePass 可继续使用至2027年1月15日，订阅不再自动续费；企业客户另行安排迁移。近期更新还加入硬件检测、适配本地模型推荐和一键下载配置。双方公布了代码与服务的后续安排，尚未披露收购后的详细产品路线图。"
+      ],
+      "highlight": "此次收购把本地部署技术纳入云端编程平台，同时改变了现有托管服务的延续方式。",
+      "source": "Replit 官方公告",
+      "url": "https://replit.com/news/replit-acquires-cline"
+    },
+    {
+      "title": "Google 发布 EmbeddingGemma 生物医学模型，支持本地多模态检索",
+      "tags": [
+        "大模型",
+        "开放权重",
+        "多模态"
+      ],
+      "publishedAt": "2026-12-18",
+      "paragraphs": [
+        "Google 于北京时间12月18日发布 EmbeddingGemma for Biomedicine，将医学图像、临床文本和单细胞基因表达数据映射到同一向量空间，用于检索、分类及检索增强生成。模型提供2.7亿参数纯文本和4.4亿活跃参数图文配置，输出768维向量，可在本地服务器或工作站离线运行。",
+        "Google 自报模型在33项主要生物医学测试中的32项超过指定基线，成绩来自官方模型卡，并非独立临床验证。权重已在 Hugging Face 等平台提供，下载须接受 HAI-DEF 使用条款。模型卡明确，原始输出不能直接用于诊断或治疗决策，具体应用仍需独立验证。"
+      ],
+      "highlight": "轻量图文检索模型开始覆盖医学与单细胞数据，为数据留在本地的研究应用增加了可下载组件。",
+      "source": "Google 官方博客",
+      "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/"
+    },
+    {
+      "title": "GitHub Copilot 在 Xcode 内置编程助手中正式可用",
+      "tags": [
+        "AI编程",
+        "开发工具"
+      ],
+      "publishedAt": "2026-12-17",
+      "paragraphs": [
+        "GitHub 于北京时间12月17日宣布，GitHub Copilot 已在 Xcode 内置编程助手中正式可用，要求 Xcode 27.3，开发者无需再安装测试版。此次集成支持编写代码、理解代码库和跨文件修改，将智能体式编程引入苹果平台的原生开发流程。",
+        "官方称所有 Copilot 计划均支持这一入口，配置位于 Xcode 的 Intelligence 设置；现有 Copilot for Xcode 扩展仍作为独立方案保留。苹果配套文档说明，智能体处理请求时可能访问项目文件，所用命令、工具与技能由开发者控制。此次发布确认了稳定版集成的可用范围，未提供开发提速的测量数据。"
+      ],
+      "highlight": "原生编程助手的稳定版接入，扩大了智能体在苹果平台开发工具中的正式使用范围。",
+      "source": "GitHub 更新日志",
+      "url": "https://blog.github.com/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga/"
+    },
+    {
+      "title": "腾讯混元发布 Hy Image3.5 正式版，增加透明图与组图生成",
+      "tags": [
+        "多模态",
+        "图像生成"
+      ],
+      "publishedAt": "2026-12-17",
+      "paragraphs": [
+        "腾讯混元于12月17日发布 Hy Image3.5 正式版，在9月预览版基础上增加视觉指代、透明图和组图生成。用户可用框选、涂抹或箭头指定修改位置，模型还可输出带 Alpha 通道的素材，并围绕同一角色或产品生成系列画面。",
+        "模型已提供官网试用与腾讯云 API，官方展示了结合智能体拆分图层、制作交互页面的流程。腾讯云当前价目表中，2K标准图折算0.20元，透明图0.30元，具体费用取决于参数和计费规则。画质与一致性改进来自腾讯内部评测；官方仍列出指令遵循、美感及密集文字渲染等不足。"
+      ],
+      "highlight": "图像生成的发布重点进一步扩展到局部修改、透明素材和成套画面的交付能力。",
+      "source": "腾讯混元官方公告",
+      "url": "https://hunyuan.tencent.com/research/100154?langVersion=zh"
+    }
+  ]
+}
