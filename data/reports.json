@@ -2,6 +2,12 @@
   "defaultLimit": 14,
   "reports": [
     {
+      "date": "2026-12-19",
+      "file": "2026-12-19.json",
+      "title": "AI 研发前沿日报 - 2026-12-19",
+      "summary": "本期关注 Gemini Helium 的高频智能体能力、GPT-Live-1.2 的实时视频交互、Mistral 5 开放权重模型，以及 Claude Code 的技能接入与运行恢复更新。"
+    },
+    {
       "date": "2026-12-18",
       "file": "2026-12-18.json",
       "title": "AI 研发前沿日报 - 2026-12-18",

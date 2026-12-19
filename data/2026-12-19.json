@@ -1,0 +1,68 @@
+{
+  "format": "news-v1",
+  "date": "2026-12-19",
+  "title": "AI 研发前沿日报 - 2026-12-19",
+  "summary": "本期关注 Gemini Helium 的高频智能体能力、GPT-Live-1.2 的实时视频交互、Mistral 5 开放权重模型，以及 Claude Code 的技能接入与运行恢复更新。",
+  "items": [
+    {
+      "title": "Google 发布 Gemini Helium，面向高频编程与并行智能体任务",
+      "tags": [
+        "大模型",
+        "智能体"
+      ],
+      "publishedAt": "2026-12-19",
+      "paragraphs": [
+        "Google 于北京时间12月19日发布 Gemini Helium，面向高频编程、并行子智能体及多步任务，开始向 Gemini API、AI Studio、Antigravity 和 Gemini 应用等入口开放。模型提供约百万 token 上下文，每百万输入与输出 token 的公告价格分别为1.50美元和7.50美元，并在 API 中重新加入面向低延迟任务的最小思考档位。",
+        "Google 称，在其内部实时编程测试中，中等思考档位的估算成本比 Hydrogen 低20%至30%；这些结果取决于任务与思考设置，属于厂商测试。各入口的开放条件不同，免费个人账户在 Gemini 应用中通过自动模型选择获得访问。"
+      ],
+      "highlight": "此次更新将高频智能体任务的响应速度、推理成本和并行执行作为主要发布重点。",
+      "source": "Google 官方博客",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
+    },
+    {
+      "title": "OpenAI 发布 GPT-Live-1.2，让语音对话持续理解实时画面",
+      "tags": [
+        "多模态",
+        "语音交互"
+      ],
+      "publishedAt": "2026-12-18",
+      "paragraphs": [
+        "OpenAI 于12月18日发布 GPT-Live-1.2，在全双工语音基础上加入原生实时视频输入，使模型说话时仍能处理摄像头或手机共享屏幕中的变化。新模型已成为 ChatGPT Plus、Pro、Business 和 Enterprise 的默认语音模型，实时视频与屏幕共享在 iOS、Android 提供，开发者也可通过 API 接入。",
+        "免费及 Go 套餐使用的 Quip 版本仅支持音频，且不提供 API。官方同时列出视觉能力的限制：模型可能漏看快速移动、误读小字，或把实际跳过的步骤判断为完成。因此，发布展示的是持续音视频交互能力，并不代表对画面和操作状态的识别已无误差。"
+      ],
+      "highlight": "语音智能体获得持续视觉输入，为实时排障、屏幕讲解和无障碍交互增加了新的接口能力。",
+      "source": "OpenAI 官方公告",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2/"
+    },
+    {
+      "title": "Mistral 5 Nano 与 Flash 开放预览，提供可下载权重和 API",
+      "tags": [
+        "开放权重",
+        "大模型"
+      ],
+      "publishedAt": "2026-12-17",
+      "paragraphs": [
+        "Mistral 于12月17日发布 Mistral 5 Nano 与 Flash 预览版，两款混合专家模型由其与 NVIDIA、Nemotron Coalition 合作开发。Nano 总参数约950亿、每次激活约70亿；Flash 总参数约4220亿、每次激活约240亿，支持百万 token 上下文，定位包括编程、智能体及知识工作。",
+        "两款模型的权重已可下载，也可通过 Mistral API 使用，并向付费 Vibe 用户开放。它们采用 Mistral 自有的开放权重许可，模型服务商及达到特定营收门槛的企业存在另行取得商业许可的要求。官方披露了内部代码任务等评测，但两款产品仍处于预览阶段，相关成绩不等同于所有业务场景的效果。"
+      ],
+      "highlight": "此次发布同时提供不同规模的开放权重模型，为自托管与托管 API 增加了新的选择。",
+      "source": "Mistral 官方公告",
+      "url": "https://mistral.ai/news/mistral-5/"
+    },
+    {
+      "title": "Claude Code 2.1.353 正式支持 MCP 服务器技能，并修复恢复与重复调用问题",
+      "tags": [
+        "AI编程",
+        "开发工具"
+      ],
+      "publishedAt": "2026-12-19",
+      "paragraphs": [
+        "Anthropic 于北京时间12月19日发布 Claude Code 2.1.353，宣布来自 MCP 服务器的 Skills 正式可用。命令行 JSON 输出新增 earlier_results，在后台工作触发后续轮次时保留此前各轮回答，便于调用方取得完整结果；诊断命令也增加了组织策略与沙盒配置问题的提示。",
+        "更新还修复了 HTTP MCP 会话失效后的重连、特定认证失败时工具调用可能重复执行，以及恢复会话后撤销操作可能误覆盖文件等问题。云端和 Remote Control 工作流可在重启后继续，恢复时不再重新运行已乱序完成的智能体。上述变化以官方版本记录为依据，恢复改进具有明确的客户端和触发条件。"
+      ],
+      "highlight": "技能分发、程序化结果收集和中断恢复在同一版本中更新，涉及编程智能体与外部工具协作的可靠性。",
+      "source": "Claude Code 官方发布记录",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.353"
+    }
+  ]
+}
