@@ -1,0 +1,68 @@
+{
+  "format": "news-v1",
+  "date": "2026-12-20",
+  "title": "AI 研发前沿日报 - 2026-12-20",
+  "summary": "本期关注 INTELLECT-4 的长任务能力、Inkling Interaction 的实时协作预览，以及 AI 内核优化和代码图检索的最新公开进展。",
+  "items": [
+    {
+      "title": "Prime Intellect 发布 INTELLECT-4，开放面向长任务的模型权重",
+      "tags": [
+        "开放权重",
+        "智能体"
+      ],
+      "publishedAt": "2026-12-18",
+      "paragraphs": [
+        "Prime Intellect 于12月18日发布 INTELLECT-4，基于 DeepSeek-V4-Flash 基座完成后训练，总参数2840亿、每次激活130亿，支持百万 token 上下文。模型与 Prime Agent 配套训练，可在持续运行的 Python 环境中调用工具、分派子任务，并通过压缩上下文接续长任务。",
+        "模型权重以 MIT 许可开放，训练与评测相关工具也已公开，并提供托管推理入口。官方披露了编程和知识工作等测试，但不同对照模型采用的智能体运行框架不同，成绩不能视为统一配置下的比较。该模型仅处理文本，自托管还需要专用的提示渲染和工具调用解析支持。"
+      ],
+      "highlight": "模型权重与配套工具共同公开，为长时间运行的开放智能体提供了可检查的实现基础。",
+      "source": "Prime Intellect 官方公告",
+      "url": "https://www.primeintellect.ai/blog/intellect-4"
+    },
+    {
+      "title": "Thinking Machines 开放 Inkling Interaction 限量预览，边对话边执行任务",
+      "tags": [
+        "多模态",
+        "实时交互"
+      ],
+      "publishedAt": "2026-12-17",
+      "paragraphs": [
+        "Thinking Machines Lab 于12月17日开放 Inkling Interaction 限量预览。模型持续处理语音、视频与屏幕内容，可在对话中启动并行分支，调用工具或把复杂工作交给后台模型，再将结果接回主对话；官方展示了同时制作图表、网页和三维模型的演示。",
+        "网页试用仅面向身在美国、年满18岁且完成支付方式验证的人，每天最多15次、每次6分钟；API 暂向少量合作伙伴预览。试用视频每秒只采样一帧，可能漏看快速变化，生成内容也无法导出。官方同时承认，长链工具调用仍可能丢失依赖关系，演示不代表稳定的生产能力。"
+      ],
+      "highlight": "实时交互模型开始把持续对话与后台任务协调结合起来，其公开可用范围仍处于受限预览阶段。",
+      "source": "Thinking Machines Lab 官方公告",
+      "url": "https://thinkingmachines.ai/news/inkling-interaction/"
+    },
+    {
+      "title": "OpenAI 公布 Etched 内核优化实验，报告28小时达到估算上限的97%",
+      "tags": [
+        "研发实践",
+        "推理优化"
+      ],
+      "publishedAt": "2026-12-18",
+      "paragraphs": [
+        "OpenAI 于12月18日公布与芯片公司 Etched 的合作实验：模型依据目标硬件的架构和编程文档，编写 Kimi-K3 的 Gated MLA 计算内核，并在28小时内将性能优化至 roofline 估算上限的97%。该上限由特定计算任务的算力与内存带宽约束估算，并非整台芯片的通用利用率。",
+        "官方还报告，在已由工程师和智能体优化的 Kimi-K3 实现上，30小时内将单芯片预填充吞吐量再提高约14.2%，输出余弦相似度超过0.999。以上属于厂商披露的特定硬件实验；公告未说明具体使用了哪款模型，也未给出独立复测结果，不能据此推断生产服务的成本降幅。"
+      ],
+      "highlight": "公开案例把 AI 编程的验证对象延伸到新芯片的软件适配，并给出了性能与数值一致性指标。",
+      "source": "OpenAI 官方实验报告",
+      "url": "https://openai.com/index/faster-inference-with-etched/"
+    },
+    {
+      "title": "Google 公布 SpannerCG 代码图方案及编程智能体成本测试",
+      "tags": [
+        "AI编程",
+        "开源工具"
+      ],
+      "publishedAt": "2026-12-19",
+      "paragraphs": [
+        "Google Cloud 于12月19日介绍开源工具 SpannerCG，并披露其代码检索成本测试。工具先把仓库中的符号、调用链和跨仓库依赖建立为代码图，再通过 MCP 向 Claude Code、Codex 等智能体提供定向查询，减少反复扫描文件。源代码在本地或流水线解析，图元数据存入团队管理的 Spanner 实例。",
+        "Google 的内部对照测试报告，token 用量最高减少50%、工具调用最高减少65%；实际差异取决于仓库结构、语言、模型与运行框架。项目也提供基于 Spanner Omni 的单机实验模式；若未提供编译器生成的 SCIP 索引，部分符号引用只能按名称尽力匹配，不能保证同等解析精度。"
+      ],
+      "highlight": "此次披露给出了共享代码图与传统文件搜索的成本对照，同时明确了索引质量和部署依赖。",
+      "source": "Google Cloud 官方博客",
+      "url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner"
+    }
+  ]
+}

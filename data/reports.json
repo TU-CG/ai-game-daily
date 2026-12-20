@@ -2,6 +2,12 @@
   "defaultLimit": 14,
   "reports": [
     {
+      "date": "2026-12-20",
+      "file": "2026-12-20.json",
+      "title": "AI 研发前沿日报 - 2026-12-20",
+      "summary": "本期关注 INTELLECT-4 的长任务能力、Inkling Interaction 的实时协作预览，以及 AI 内核优化和代码图检索的最新公开进展。"
+    },
+    {
       "date": "2026-12-19",
       "file": "2026-12-19.json",
       "title": "AI 研发前沿日报 - 2026-12-19",
