@@ -2,6 +2,12 @@
   "defaultLimit": 14,
   "reports": [
     {
+      "date": "2026-12-25",
+      "file": "2026-12-25.json",
+      "title": "AI 研发前沿日报 - 2026-12-25",
+      "summary": "GLM-5.4 开放模型权重，OpenAI 将声音生成引入编程与创作环境，Crush 通过 ACP 连接多种编辑器。"
+    },
+    {
       "date": "2026-12-24",
       "file": "2026-12-24.json",
       "title": "AI 研发前沿日报 - 2026-12-24",

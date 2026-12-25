@@ -1,0 +1,53 @@
+{
+  "format": "news-v1",
+  "date": "2026-12-25",
+  "title": "AI 研发前沿日报 - 2026-12-25",
+  "summary": "GLM-5.4 开放模型权重，OpenAI 将声音生成引入编程与创作环境，Crush 通过 ACP 连接多种编辑器。",
+  "items": [
+    {
+      "title": "智谱开放 GLM-5.4 权重，提供多精度版本与本地部署支持",
+      "tags": [
+        "大模型",
+        "开放权重"
+      ],
+      "publishedAt": "2026-12-23",
+      "paragraphs": [
+        "智谱于 12 月 23 日在 Hugging Face 官方仓库发布 GLM-5.4 权重，提供 MXFP8、FP8 和 BF16 精度版本，将此前的托管模型扩展为可自行部署的模型。官方模型卡列出 SGLang、vLLM、TokenSpeed 和 Transformers 部署支持；这是权重开放进展，模型本身已于 11 月公布。",
+        "该模型采用循环 Transformer 架构，重复使用一段网络层以增加计算深度。仓库采用自定义 GLM-5.4 许可，允许部署、修改和微调，但对经营模型即服务、且自身及关联方连续十二个月合计收入超过十亿美元的主体，要求商业使用前通过安全审查。官方称其能力可比更大模型，当前模型卡未给出相应完整基准表，不能视作独立验证结论。"
+      ],
+      "highlight": "权重、部署工具入口和许可条件一并公开，使该模型增加了托管 API 之外的使用路径。",
+      "source": "智谱官方 Hugging Face 模型仓库",
+      "url": "https://huggingface.co/zai-org/GLM-5.4"
+    },
+    {
+      "title": "OpenAI 向付费用户推出 ChatGPT 与 Codex 声音生成",
+      "tags": [
+        "多模态",
+        "研发工具"
+      ],
+      "publishedAt": "2026-12-23",
+      "paragraphs": [
+        "OpenAI 在 12 月 23 日的官方更新日志中宣布，为 Codex 和 ChatGPT 的 Work 模式加入声音生成，支持用文字生成并叠加音效、环境声、纯音乐及合成语音，可用于视频、动画和交互项目。官方帮助文档称，系统可生成高保真立体声，并按描述调整不同声音的音量和出现时机。",
+        "这项功能面向全球所有 ChatGPT 付费套餐，在网页端和桌面端逐步开放；ChatGPT 中需启用较高推理强度，Instant 模式和 API 暂不支持，且有用量限制。生成仅接受文字输入，不能编辑上传的录音、降噪或克隆声音，也不支持独立歌曲及演唱。现有项目可以添加新生成的声音，这与直接修改上传音频的能力有明确区别。"
+      ],
+      "highlight": "声音素材生成进入编程与创作环境，开放范围仍受产品模式和输入能力限制。",
+      "source": "OpenAI 官方更新日志",
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+    },
+    {
+      "title": "Crush 1.2.0 支持 ACP，连接 Zed 与 JetBrains 编辑器",
+      "tags": [
+        "AI 编程",
+        "开源工具"
+      ],
+      "publishedAt": "2026-12-24",
+      "paragraphs": [
+        "Charm 于北京时间 12 月 24 日发布开源编程智能体 Crush 1.2.0，加入 Agent Client Protocol（ACP）支持，让 Zed、JetBrains 等兼容编辑器直接使用 Crush，并沿用终端会话的工具、权限和历史记录。附加能力取决于编辑器支持，包括读取未保存改动、审核差异和执行获准命令。",
+        "团队称，交互会话的系统提示与工具说明由约 2.17 万词元降至约 1 万，同时调整内存管理及工具输出长度；这不等于整体任务成本减半。客户端与服务端模式仍属实验功能且默认关闭，新版增加令牌认证和断线续接，但普通 TCP 传输仍不加密，官方要求跨机器连接经 SSH 隧道保护。"
+      ],
+      "highlight": "标准协议让同一开源编程智能体跨编辑器复用，版本说明也披露了提示开销与远程连接限制。",
+      "source": "Charm 官方 GitHub 发布说明",
+      "url": "https://github.com/charmbracelet/crush/releases/tag/v1.2.0"
+    }
+  ]
+}
