@@ -2,6 +2,12 @@
   "defaultLimit": 14,
   "reports": [
     {
+      "date": "2026-12-26",
+      "file": "2026-12-26.json",
+      "title": "AI 研发前沿日报 - 2026-12-26",
+      "summary": "Ling-3.3-flash 与混元 Hy4.1 Flash 开放多模态模型权重，Ling-Harness 发布面向长时间编程任务的开源工具。"
+    },
+    {
       "date": "2026-12-25",
       "file": "2026-12-25.json",
       "title": "AI 研发前沿日报 - 2026-12-25",
